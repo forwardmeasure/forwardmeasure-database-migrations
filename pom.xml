@@ -56,6 +56,7 @@
     <module>forwardmeasure-database-migrations-api</module>
     <module>forwardmeasure-database-migrations-jdbc</module>
     <module>forwardmeasure-database-migrations-liquibase</module>
+    <module>forwardmeasure-database-migrations-architecture-tests</module>
   </modules>
   <dependencyManagement>
     <dependencies>
